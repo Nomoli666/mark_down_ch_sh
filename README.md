@@ -1,4 +1,4 @@
-# Cheat sheet
+# 🔥 Cheat sheet 🔥
 
 ## Headings
 
@@ -66,7 +66,7 @@
     [Link to another file in the repository](media/nggup.jpg)
 ```
 
-[Test](media/nggup.jpg)
+👉 [Test](media/nggup.jpg) 👈
 
 ## Custom anchors
 
